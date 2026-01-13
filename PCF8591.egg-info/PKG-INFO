@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: PCF8591
+Version: 0.0.1
+Summary: PCF8591 Module
+Home-page: https://joy-it.net/
+Author: Joy-it
+License-File: LICENSE
+Dynamic: author
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: summary
